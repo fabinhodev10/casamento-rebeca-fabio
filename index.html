@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rebeca & Fabio</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <main class="container">
+
+        <div class="banner">
+            <img src="banner.png" alt="foto convite">
+        </div>
+
+        <section class="confirmacao">
+
+            <h1 id="saudacao">
+                Bem-vindo!
+            </h1>
+
+            <p>
+                Estamos muito felizes em compartilhar esse momento especial com você ❤️
+            </p>
+
+            <form id="formulario">
+
+                <input
+                    type="text"
+                    id="nome"
+                    placeholder="Seu nome"
+                    required
+                >
+
+                <select id="confirmacao">
+
+                    <option value="Sim">
+                        ✅ Confirmo Presença
+                    </option>
+
+                    <option value="Nao">
+                        ❌ Não poderei comparecer
+                    </option>
+
+                </select>
+
+                <button type="submit" id="btnConfirmar">
+                    Confirmar
+                </button>
+
+            </form>
+
+            <div id="mensagem"></div>
+
+        </section>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
